@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="JETUSA logo">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#16325c"/>
+      <stop offset="55%" stop-color="#0a1b36"/>
+      <stop offset="100%" stop-color="#040b16"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4f4"/>
+      <stop offset="35%" stop-color="#d3121e"/>
+      <stop offset="70%" stop-color="#f4f7fb"/>
+      <stop offset="100%" stop-color="#8e1020"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d5dbe6"/>
+    </linearGradient>
+    <clipPath id="disc">
+      <circle cx="256" cy="256" r="214"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#07111f"/>
+  <circle cx="256" cy="256" r="236" fill="url(#rim)"/>
+  <circle cx="256" cy="256" r="214" fill="url(#bg)"/>
+  <g clip-path="url(#disc)">
+    <g transform="translate(96 118)">
+      <path d="M8 16 C70 4 120 28 168 18 C210 10 250 22 312 8 L320 196 C250 214 190 188 140 204 C90 218 50 196 8 208 Z" fill="#3c3c3c"/>
+      <path d="M14 28 C78 16 128 40 176 30 C214 22 252 34 306 20 L312 46 C250 62 196 40 140 54 C86 68 48 48 14 58 Z" fill="#b22234"/>
+      <path d="M14 58 C78 46 128 70 176 60 C214 52 252 64 306 50 L310 76 C248 92 194 70 138 84 C84 98 46 78 14 88 Z" fill="#ffffff"/>
+      <path d="M14 88 C78 76 128 100 176 90 C214 82 252 94 304 80 L308 106 C246 122 192 100 136 114 C82 128 44 108 14 118 Z" fill="#b22234"/>
+      <path d="M14 118 C78 106 128 130 176 120 C214 112 252 124 302 110 L306 136 C244 152 190 130 134 144 C80 158 42 138 14 148 Z" fill="#ffffff"/>
+      <path d="M14 148 C78 136 128 160 176 150 C214 142 250 154 300 140 L302 166 C240 182 186 160 132 174 C78 188 40 168 14 178 Z" fill="#b22234"/>
+      <path d="M18 24 H148 V112 H18 Z" fill="#3c3c3c"/>
+      <path d="M22 28 H144 C138 36 150 48 140 58 C128 70 146 78 136 90 C126 102 144 108 140 116 H22 Z" fill="#1d3f8b"/>
+      <g fill="#ffffff">
+        <circle cx="40" cy="44" r="3.1"/><circle cx="62" cy="44" r="3.1"/><circle cx="84" cy="44" r="3.1"/><circle cx="106" cy="44" r="3.1"/><circle cx="128" cy="44" r="3.1"/>
+        <circle cx="51" cy="60" r="3.1"/><circle cx="73" cy="60" r="3.1"/><circle cx="95" cy="60" r="3.1"/><circle cx="117" cy="60" r="3.1"/>
+        <circle cx="40" cy="76" r="3.1"/><circle cx="62" cy="76" r="3.1"/><circle cx="84" cy="76" r="3.1"/><circle cx="106" cy="76" r="3.1"/><circle cx="128" cy="76" r="3.1"/>
+        <circle cx="51" cy="92" r="3.1"/><circle cx="73" cy="92" r="3.1"/><circle cx="95" cy="92" r="3.1"/><circle cx="117" cy="92" r="3.1"/>
+      </g>
+    </g>
+  </g>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="#f4f7fb" stroke-opacity="0.18" stroke-width="2"/>
+  <text x="256" y="392" text-anchor="middle" font-family="Impact, 'Arial Narrow', sans-serif" font-size="68" fill="#f7f7f5" letter-spacing="4">JETUSA</text>
+  <text x="256" y="424" text-anchor="middle" font-family="Impact, 'Arial Narrow', sans-serif" font-size="18" fill="#e10600" letter-spacing="6">STELLAR ASSET</text>
+</svg>
