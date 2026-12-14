@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JETUSA · Stellar asset</title>
+  <meta name="description" content="JETUSA is a custom asset on the Stellar network. Trade the JETUSA / XLM pair on StellarTerm.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="images/whitehouse.svg" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="net" aria-hidden="true"></canvas>
+  <header class="bar">
+    <a class="brand" href="#top">
+      <img src="images/logo.svg" alt="" width="36" height="36">
+      <span>JETUSA</span>
+    </a>
+    <div class="clock" aria-live="polite">
+      <span class="clock-label">US Eastern</span>
+      <time id="clock" datetime="">--:--:-- --</time>
+    </div>
+    <a class="trade" href="https://stellarterm.com/#exchange/JETUSA-GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA/XLM-native" rel="noopener noreferrer">Trade JETUSA</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="scene">
+        <img src="images/whitehouse.svg" alt="The White House at night, with an open lawn and a flagpole in front">
+        <div class="pole" aria-hidden="true"><span class="finial"></span></div>
+        <canvas id="flag" aria-label="American flag waving"></canvas>
+      </div>
+      <p class="kicker">Stellar asset · code JETUSA</p>
+      <h1>JETUSA</h1>
+      <p class="lede">A custom token on the Stellar public network. The buyer who receives it in their own wallet holds the keys to that balance.</p>
+      <a class="trade trade-main" href="https://stellarterm.com/#exchange/JETUSA-GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA/XLM-native" rel="noopener noreferrer">Trade on StellarTerm</a>
+    </section>
+
+    <section class="grid">
+      <article>
+        <h2>Stellar</h2>
+        <p>Stellar is an open blockchain for issuing and sending digital assets. Accounts pay fees in lumens (XLM). A transfer usually confirms in a few seconds, and the fee is a fraction of a cent. A custom asset is identified by its code plus the public account that issues it.</p>
+      </article>
+      <article>
+        <h2>This asset</h2>
+        <dl>
+          <div>
+            <dt>Code</dt>
+            <dd>JETUSA</dd>
+          </div>
+          <div>
+            <dt>Issuer</dt>
+            <dd><code id="issuer">GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA</code></dd>
+          </div>
+          <div>
+            <dt>Metadata</dt>
+            <dd><a href="/.well-known/stellar.toml">stellar.toml</a></dd>
+          </div>
+        </dl>
+        <button type="button" id="copy" class="ghost">Copy issuer</button>
+      </article>
+      <article>
+        <h2>Ownership</h2>
+        <p>JETUSA sent to a buyer’s own Stellar account is controlled by that account’s keys. On the public network, this issuer currently has authorization-required, authorization-revocable, and clawback turned off. Those flags can still be changed until the issuer makes authorization immutable. The tokens in a buyer’s wallet are not a transfer of the issuer account or of this website.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Independent asset page for hosting at xlmusa.pages.dev. JETUSA is not issued by, affiliated with, or endorsed by the United States government, the White House, the Department of Defense, or any military command.</p>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
