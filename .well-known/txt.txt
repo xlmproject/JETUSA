@@ -1,0 +1,40 @@
+<div class="clock-container" id="us-time"></div>
+
+<div class="container">
+    <div class="hero-section">
+        <h1>JETUSA</h1>
+        <h2>The Future of Digital Currency</h2>
+        <p class="token-info">
+            Experience the power of decentralized finance with JETUSA. Built on the robust Stellar network, JETUSA offers fast, secure, and low-cost transactions for a global community.
+        </p>
+        <div class="token-address">
+            Token Address: GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA
+        </div>
+        <a href="https://stellarterm.com/trade/JETUSA-GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA" class="cta-button" target="_blank">Trade JETUSA Now</a>
+    </div>
+</div>
+
+<div class="white-house-container">
+    <div class="white-house-image">
+        <!-- Placeholder for White House image. Replace with actual image URL. -->
+        <!-- The flag is positioned absolutely relative to this container -->
+        <div class="flag"></div>
+    </div>
+</div>
+
+<script>
+    function updateClock() {
+        const now = new Date();
+        const usTimeElement = document.getElementById('us-time');
+        usTimeElement.textContent = now.toLocaleString('en-US', { timeZone: 'America/New_York', hour12: true });
+    }
+    setInterval(updateClock, 1000);
+    updateClock(); // Initial call
+
+    // Placeholder for White House image - replace with a real image URL
+    // For a realistic animation, you might need a sequence of images or a Lottie animation.
+    // For simplicity, this example uses a CSS animation on a flag element.
+    // A more advanced approach would involve SVG or a library like Lottie.
+    // Example: const whiteHouseImage = document.querySelector('.white-house-image');
+    // whiteHouseImage.style.backgroundImage = "url('path/to/your/white_house.png')";
+</script>
