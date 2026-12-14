@@ -1,43 +1,16 @@
-# stellar.toml
-# Documentation: https://developers.stellar.org/docs/stellar-toml/
 
-# General Information
-NETWORK_PASSPHRASE="Public Stellar Network ; Stellar ; Testnet"
-FEDERATION_SERVER="https://xlmusa.pages.dev/federation"
-AUTH_SERVER="https://xlmusa.pages.dev/auth"
+[DOCUMENTATION]
+ORG_NAME = "JETUSA"
+ORG_URL = "https://jetusa.pages.dev/"
+ORG_LOGO = "https://jetusa.pages.dev/"
+ORG_OFFICIAL_EMAIL = ""
+ORG_TWITTER = ""
 
-# Organization Information
-[CURRENCIES]
-GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA = "JETUSA"
-
-# General organization information
-ORG_NAME="JETUSA Organization"
-ORG_URL="https://xlmusa.pages.dev/"
-ORG_DESCRIPTION="JETUSA token on the Stellar network."
-ORG_LOGO="https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/1280px-Flag_of_the_United_States.svg.png" # Placeholder logo URL
-
-# Token Information
 [[CURRENCIES]]
-code="JETUSA"
-issuer="GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA"
-display_decimals=7
-precision=7
-theme="dark"
-status="live"
-from=1700000000 # Example timestamp: November 14, 2023
-# Add a link to your trading page
-trade_url="https://stellarterm.com/trade/JETUSA-GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA"
-
-# More detailed information about the currency
-[CURRENCIES.GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA]
-description="JETUSA is a revolutionary digital currency on the Stellar network, designed for fast, secure, and global transactions. Own the future of finance."
-fixed_number="1000000000" # Example: 1 Billion JETUSA tokens
-is_canonical=true
-# Replace with actual links if you have them
-documentation_url="https://xlmusa.pages.dev/docs"
-swap_aggregate="https://xlmusa.pages.dev/swap"
-
-# Compliance information (optional, but recommended for trust)
-# [PRINCIPLES]
-# VALIDATOR="https://your-validator-service.com"
-# LEGAL_REPRESENTATIVE="https://your-legal-rep-website.com"
+code = "JETUSA"
+issuer = "GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA"
+name = "JETUSA"
+desc = "JETUSA"
+display_decimals = 7
+image = "https://jetusa.pages.dev/logo.png"
+status = "live"
