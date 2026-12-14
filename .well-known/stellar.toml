@@ -1,1 +1,16 @@
 
+[DOCUMENTATION]
+ORG_NAME = "JETUSA"
+ORG_URL = "https://jetusa.pages.dev/"
+ORG_LOGO = "https://jetusa.pages.dev/"
+ORG_OFFICIAL_EMAIL = ""
+ORG_TWITTER = ""
+
+[[CURRENCIES]]
+code = "JETUSA"
+issuer = "GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA"
+name = "JETUSA"
+desc = "JETUSA"
+display_decimals = 7
+image = "https://jetusa.pages.dev/logo.png"
+status = "live"
